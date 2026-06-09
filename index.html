@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔥 Roast Battles</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ── Header ── -->
+    <header class="header">
+        <div class="header-inner">
+            <h1 class="logo">🔥 Roast Battles</h1>
+            <span class="tagline">Pick your opponent. Throw heat. Get roasted back.</span>
+        </div>
+    </header>
+
+    <!-- ── Main layout ── -->
+    <div class="app-container">
+
+        <!-- ── Sidebar: Persona selector ── -->
+        <aside class="sidebar" id="sidebar">
+            <h2 class="sidebar-title">Choose Your Opponent</h2>
+            <div class="persona-list" id="personaList">
+                <!-- Populated by JS -->
+            </div>
+            <div class="sidebar-footer">
+                <button class="btn-reset" id="btnReset" title="Start a new battle">🔄 New Battle</button>
+            </div>
+        </aside>
+
+        <!-- ── Chat area ── -->
+        <main class="chat-area">
+            <div class="chat-header" id="chatHeader">
+                <span class="chat-opponent-icon">🎤</span>
+                <span class="chat-opponent-name" id="chatOpponentName">Savage Comedian</span>
+                <span class="chat-status" id="chatStatus"></span>
+            </div>
+
+            <div class="chat-messages" id="chatMessages">
+                <div class="empty-state" id="emptyState">
+                    <div class="empty-icon">🔥</div>
+                    <h3>Welcome to the Roast Arena</h3>
+                    <p>Pick an opponent from the left, then type your best roast below.<br>The AI will fire back — no mercy.</p>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <div class="typing-indicator" id="typingIndicator" style="display:none;">
+                    <span></span><span></span><span></span>
+                </div>
+                <form class="chat-form" id="chatForm" autocomplete="off">
+                    <input
+                        type="text"
+                        id="messageInput"
+                        class="chat-input"
+                        placeholder="Type your roast..."
+                        maxlength="500"
+                        autofocus
+                    />
+                    <button type="submit" class="btn-send" id="btnSend" title="Send roast">🔥</button>
+                </form>
+                <div class="char-count" id="charCount">0 / 500</div>
+            </div>
+        </main>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

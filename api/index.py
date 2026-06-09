@@ -117,7 +117,7 @@ PERSONAS = {
 
 # ── Routes ─────────────────────────────────────────────────────────────────
 
-@app.route("/api/personas", methods=["GET"])
+@app.route("/personas", methods=["GET"])
 def list_personas():
     """Return available roast personas (without system prompts)."""
     return jsonify({
@@ -126,7 +126,7 @@ def list_personas():
     })
 
 
-@app.route("/api/roast", methods=["POST"])
+@app.route("/roast", methods=["POST"])
 def roast():
     """Send a roast to the AI and get one back."""
     data = request.get_json(silent=True) or {}

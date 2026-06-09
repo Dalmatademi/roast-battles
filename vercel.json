@@ -1,3 +1,7 @@
 {
-    "buildCommand": "pip install -r requirements.txt"
+    "buildCommand": "pip install -r requirements.txt",
+    "routes": [
+        { "handle": "filesystem" },
+        { "src": "/api/(.*)", "dest": "/api/index.py" }
+    ]
 }
